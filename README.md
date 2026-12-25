@@ -14,4 +14,11 @@ Read the [TOC 0.2.0 draft specification](SPECIFICATION.md) for the notation, Uni
 
 TOC is currently a draft orthographic specification, usable manually. A reference implementation, input methods, and automatic language annotation (Auto TOC) are planned.
 
+## Licensing
+
+- [Specification and documentation — CC BY 4.0](LICENSES/CC-BY-4.0.txt)
+- [CLI and Auto TOC source code — MIT](LICENSES/MIT.txt) (planned implementations)
+
+See [LICENSE](LICENSE) for the exact scope of each license. Attribution: TOC contributors (Cybernoesis).
+
 Project: Cybernoesis.

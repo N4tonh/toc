@@ -3,6 +3,7 @@
 **Version:** 0.2.0 · Draft with script descriptors  
 **Date:** 2026-12-25  
 **Project:** Cybernoesis  
+**License:** [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · TOC contributors (Cybernoesis)  
 **Motto:** Many languages. One discourse.
 
 TOC is a plain-text orthographic convention for marking deliberate changes of language within written discourse. It places a compact superscript language descriptor, optionally specifying the writing system, immediately before a passage and a small raised dot immediately after it. The passage remains in its original language and writing system.
@@ -292,7 +293,7 @@ A formatter should reproduce the exact source when parsing and serializing valid
 
 ## 10. Input and software support (informative)
 
-TOC remains usable by copying the Unicode characters or generating them with a text expansion mechanism. The following are proposed Compose sequences for Linux; they are examples for future configuration, not default keyboard bindings:
+TOC remains usable by copying the Unicode characters or generating them with a text expansion mechanism. The following are proposed Compose sequences for Linux; they are illustrative examples for future configuration, not default keyboard bindings. Existing Compose tables may already define these sequences (for example, plus-plus and period-period in the upstream libX11 en_US.UTF-8 table, and longer dash sequences beginning with minus-minus). A real implementation should use a conflict-free TOC-specific prefix or editor command, and must check the active locale and input configuration before installing any bindings:
 
 | Input sequence | Output |
 |---|---|
