@@ -1,0 +1,11 @@
+[package]
+name = "toc"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Offline reference CLI for Translingual Orthographic Convention 0.2.0"
+repository = "https://github.com/N4tonh/toc"
+readme = "README.md"
+
+[dependencies]

@@ -15,5 +15,5 @@ and build code:
   Full text: LICENSES/MIT.txt
 
 These are distinct scopes, not alternative licenses for the same material.
-The implementation scope applies when source code is added. Third-party
-material remains subject to its own applicable license notices.
+The implementation scope covers the current CLI and future Auto TOC code.
+Third-party material remains subject to its own applicable license notices.
